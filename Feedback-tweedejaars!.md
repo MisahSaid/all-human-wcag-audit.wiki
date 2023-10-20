@@ -1,0 +1,3 @@
+Tijdens het bespreken hebben we gekeken naar wat ik heb gedaan en hoe ik iets zou oplossen. Wat een interessant leerpuntje was eigenlijk niet zo zeer over wat ik heb opgeschreven of wat mijn oplossing zou zijn.
+
+Is wat schrijf je eigenlijk bij een alt tekst? Wanneer zou jij het eigenlijk weglaten? In een alt tekst schrijf je niet "foto, van boek cover" bijvoorbeeld. Want eigenlijk weet degiene die een screenreader gebruikt nog steeds niet wat er staat dan. Wat je wel zou kunnen doen "cover, [naam van het boek], [wat je ziet op de foto]. 
